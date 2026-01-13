@@ -1,0 +1,6 @@
+READemption version: 2.0.4
+Python version: 3.9.21 | packaged by conda-forge | (main, Apr  9 2025, 09:09:16)  [GCC 13.3.0]
+Biopython version: 1.85
+pysam version: 0.22.1
+matplotlib version: 3.9.1
+pandas version: 2.3.1
